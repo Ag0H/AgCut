@@ -1,0 +1,15 @@
+*.exe
+*.o
+*.obj
+*.pdb
+build/
+.vscode/
+__pycache__/
+.env
+/IDEA.md
+*.mp4
+!/测试 4比3.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
